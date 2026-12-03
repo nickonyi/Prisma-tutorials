@@ -9,7 +9,7 @@ async function main() {
       posts: {
         create: {
           title: "Hello  world",
-          content: "Hello to the world",
+          content: "Hello to the world and to the back again",
         },
       },
     },
